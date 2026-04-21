@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Kemeja Flannel Kotak-Kotak",
+    "price": 185000,
+    "category": "Kemeja",
+    "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&h=300&fit=crop",
+    "description": "Kemeja flannel motif kotak-kotak dengan bahan cotton tebal. Cocok untuk tampilan casual sehari-hari maupun hangout.",
+    "stock": 30,
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "name": "Kaos Oversize Polos",
+    "price": 95000,
+    "category": "Kaos",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop",
+    "description": "Kaos oversize polos berbahan cotton combed 30s. Adem, nyaman, dan cocok dipadukan dengan berbagai outfit.",
+    "stock": 60,
+    "rating": 4.3
+  },
+  {
+    "id": 3,
+    "name": "Celana Jeans Slim Fit Pria",
+    "price": 275000,
+    "category": "Celana",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=300&fit=crop",
+    "description": "Celana jeans slim fit berbahan denim premium. Potongan modern yang pas di badan, cocok untuk berbagai kesempatan.",
+    "stock": 25,
+    "rating": 4.4
+  },
+  {
+    "id": 4,
+    "name": "Sepatu Sneakers Putih Klasik",
+    "price": 420000,
+    "category": "Sepatu",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop",
+    "description": "Sepatu sneakers putih klasik dengan sol karet tebal. Ringan, nyaman, dan mudah dipadukan dengan outfit apapun.",
+    "stock": 18,
+    "rating": 4.7
+  },
+  {
+    "id": 5,
+    "name": "Jaket Bomber Varsity",
+    "price": 450000,
+    "category": "Jaket",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop",
+    "description": "Jaket bomber varsity dengan detail bordir di bagian belakang. Bahan polyester tebal, cocok untuk musim dingin.",
+    "stock": 15,
+    "rating": 4.6
+  },
+  {
+    "id": 6,
+    "name": "Celana Chino Slim",
+    "price": 220000,
+    "category": "Celana",
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&h=300&fit=crop",
+    "description": "Celana chino slim berbahan katun stretch. Nyaman dipakai seharian, tersedia dalam berbagai warna netral.",
+    "stock": 35,
+    "rating": 4.2
+  },
+  {
+    "id": 7,
+    "name": "Sepatu Loafers Kulit Sintetis",
+    "price": 310000,
+    "category": "Sepatu",
+    "image": "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=400&h=300&fit=crop",
+    "description": "Sepatu loafers berbahan kulit sintetis premium. Elegan dan cocok untuk tampilan semi-formal maupun casual.",
+    "stock": 20,
+    "rating": 4.4
+  },
+  {
+    "id": 8,
+    "name": "Hoodie Polos Tebal",
+    "price": 320000,
+    "category": "Jaket",
+    "image": "https://images.unsplash.com/photo-1680292783974-a9a336c10366?q=80&w=694&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Hoodie polos berbahan fleece tebal dan hangat. Ada kantong depan dan tali hoodie, cocok untuk cuaca dingin.",
+    "stock": 28,
+    "rating": 4.5
+  },
+  {
+    "id": 9,
+    "name": "Dress Midi Floral Wanita",
+    "price": 235000,
+    "category": "Dress",
+    "image": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&h=300&fit=crop",
+    "description": "Dress midi motif floral berbahan rayon lembut. Potongan A-line yang feminin, cocok untuk acara casual hingga semi-formal.",
+    "stock": 22,
+    "rating": 4.6
+  },
+  {
+    "id": 10,
+    "name": "Kaos Polo Pique",
+    "price": 145000,
+    "category": "Kaos",
+    "image": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400&h=300&fit=crop",
+    "description": "Kaos polo berbahan pique cotton berkualitas. Tampilan rapi dan elegan, cocok untuk kerja casual maupun hangout.",
+    "stock": 40,
+    "rating": 4.3
+  },
+  {
+    "id": 11,
+    "name": "Sepatu Sandal Kulit",
+    "price": 195000,
+    "category": "Sepatu",
+    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=400&h=300&fit=crop",
+    "description": "Sandal kulit sintetis dengan tali adjustable. Nyaman dipakai seharian, cocok untuk tampilan casual.",
+    "stock": 30,
+    "rating": 4.1
+  },
+  {
+    "id": 12,
+    "name": "Celana Jogger Sweatpants",
+    "price": 175000,
+    "category": "Celana",
+    "image": "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=400&h=300&fit=crop",
+    "description": "Celana jogger berbahan fleece lembut. Elastis di pinggang dan pergelangan kaki, nyaman untuk santai di rumah maupun olahraga.",
+    "stock": 45,
+    "rating": 4.2
+  },
+  {
+    "id": 13,
+    "name": "Kemeja Oxford Polos",
+    "price": 210000,
+    "category": "Kemeja",
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=300&fit=crop",
+    "description": "Kemeja oxford polos berbahan cotton oxford yang breathable. Cocok untuk tampilan formal maupun smart casual.",
+    "stock": 20,
+    "rating": 4.5
+  },
+  {
+    "id": 14,
+    "name": "Sepatu Running Sport",
+    "price": 380000,
+    "category": "Sepatu",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop",
+    "description": "Sepatu running dengan teknologi cushioning dan sol anti-slip. Ringan dan nyaman untuk olahraga maupun aktivitas sehari-hari.",
+    "stock": 16,
+    "rating": 4.6
+  },
+  {
+    "id": 15,
+    "name": "Blouse Wanita Lengan Panjang",
+    "price": 165000,
+    "category": "Atasan",
+    "image": "https://images.unsplash.com/photo-1564257631407-4deb1f99d992?w=400&h=300&fit=crop",
+    "description": "Blouse wanita lengan panjang berbahan sifon lembut. Tersedia dalam berbagai warna pastel yang elegan.",
+    "stock": 25,
+    "rating": 4.4
+  },
+  {
+    "id": 16,
+    "name": "Jaket Denim Klasik",
+    "price": 395000,
+    "category": "Jaket",
+    "image": "https://images.unsplash.com/photo-1523205771623-e0faa4d2813d?w=400&h=300&fit=crop",
+    "description": "Jaket denim klasik dengan detail kancing dan kantong depan. Timeless style yang cocok dipadukan dengan outfit apapun.",
+    "stock": 18,
+    "rating": 4.7
+  }
+]
